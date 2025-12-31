@@ -1,0 +1,7 @@
+{
+  "name": "Satyam EyeCare",
+  "description": "Premium yet affordable eyeglasses e-store and eye clinic booking portal for Urban Indians. High-quality specs under ₹2000, professional eye checkups, and myopia care.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
